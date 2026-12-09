@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>THE LAST BIOSPHERE — 9:16 Vertical Cinematic</title>
+  
+</head>
+<body>
+  <div id="stage">
+    <canvas id="biosphere-canvas"></canvas>
+
+    <div id="finale-blackout"></div>
+
+    <div id="finale-overlay">
+      <div class="finale-title">THE LAST BIOSPHERE</div>
+      <div class="finale-sub">A WORLD WITHIN.</div>
+      <button id="replay-btn" type="button">Replay Cinematic</button>
+    </div>
+
+    <div id="start-screen">
+      <div class="eyebrow">9:16 Vertical Experience</div>
+      <h1 class="main-title">THE LAST<br />BIOSPHERE</h1>
+      <div class="subtitle">Real-Time Procedural Cinema • 90s</div>
+      <button id="play-btn" type="button">Play Cinematic</button>
+      <div class="start-hint">Sound synthesized in real time • Tap anywhere during playback for controls</div>
+    </div>
+
+    <div id="hud">
+      <div id="hud-bar">
+        <div class="hud-group">
+          <button id="restart-btn" class="hud-btn" type="button">Restart</button>
+          <button id="sound-btn" class="hud-btn" type="button">Sound: On</button>
+          <div class="vol-wrap">
+            <input id="volume-slider" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Master Volume" />
+          </div>
+        </div>
+        <div class="hud-group">
+          <span id="time-label">00:00 / 01:30</span>
+          <button id="fullscreen-btn" class="hud-btn" type="button">Full</button>
+        </div>
+      </div>
+      <div id="progress-track">
+        <div id="progress-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
